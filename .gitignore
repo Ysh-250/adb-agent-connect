@@ -1,0 +1,30 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Compiled class files
+*.class
+# Gradle
+.gradle/
+build/
+# Android
+*.apk
+*.aar
+*.ap_
+*.dex
+# Android Studio
+*.iml
+.idea/
+.gradle/
+local.properties
+# OS
+.DS_Store
+Thumbs.db
+# Log files
+*.log

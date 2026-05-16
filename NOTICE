@@ -1,0 +1,10 @@
+ADB Agent Connect
+Copyright 2026 RikkaHub Contributors
+
+This product includes software developed by MuntashirAkon:
+- libadb-android (https://github.com/MuntashirAkon/libadb-android)
+  Licensed under GPL-3.0-or-later OR Apache-2.0
+
+This product includes software developed by The Legion of the Bouncy Castle Inc:
+- Bouncy Castle Crypto APIs (https://www.bouncycastle.org)
+  Licensed under MIT
